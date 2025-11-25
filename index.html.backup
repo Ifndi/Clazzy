@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Learn Smarter with AI-Powered E-Learning - Adaptive learning, AI tutors, and personalized education">
+  <title>AI-Powered E-Learning Platform | Learn Smarter</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <i class="fas fa-graduation-cap"></i>
+        <span>LearnAI</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-background"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <h1 class="hero-title">Learn Smarter with AI-Powered E-Learning</h1>
+        <p class="hero-subtitle">Experience the future of education with personalized AI tutors, adaptive learning
+          paths, and real-time progress tracking. Transform your learning journey today.</p>
+        <div class="hero-buttons">
+          <a href="#courses" class="btn btn-primary">
+            <i class="fas fa-rocket"></i> Start Learning
+          </a>
+          <a href="#courses" class="btn btn-secondary">
+            <i class="fas fa-compass"></i> Explore Courses
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">50K+</span>
+            <span class="stat-label">Students</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">500+</span>
+            <span class="stat-label">Courses</span>
+          </div>
+          <section class="features" id="features">
+            <div class="container">
+              <div class="section-header">
+                <h2 class="section-title">Why Choose Our Platform</h2>
+                <p class="section-subtitle">Cutting-edge features designed to accelerate your learning</p>
+              </div>
+              <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up">
+                  <div class="feature-icon">
+                    <i class="fas fa-robot"></i>
+                  </div>
+                  <h3>AI Tutor</h3>
+                  <p>Get instant answers and personalized guidance from our intelligent AI assistant, available 24/7 to
+                    help you
+                    master any topic.</p>
+                  <div class="feature-highlight"></div>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                  <div class="feature-icon">
+                    <i class="fas fa-brain"></i>
+                  </div>
+                  <h3>Adaptive Learning</h3>
+                  <p>Our AI analyzes your learning patterns and adapts content difficulty in real-time, ensuring optimal
+                    challenge and growth.</p>
+                  <div class="feature-highlight"></div>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                  <div class="feature-icon">
+                    <i class="fas fa-puzzle-piece"></i>
+                  </div>
+                  <h3>Microlearning</h3>
+                  <p>Bite-sized lessons designed for maximum retention. Learn efficiently with focused, digestible
+                    content
+                    modules.</p>
+                  <div class="feature-highlight"></div>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                  <div class="feature-icon">
+                    <i class="fas fa-certificate"></i>
+                  </div>
+                  <h3>Course Certification</h3>
+                  <p>Earn industry-recognized certificates upon completion. Showcase your skills and boost your career
+                    prospects.</p>
+                  <div class="feature-highlight"></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Popular Courses Section -->
+          <section class="courses" id="courses">
+            <div class="container">
+              <div class="section-header">
+                <h2 class="section-title">Popular Courses</h2>
+                <p class="section-subtitle">Start your learning journey with our most loved courses</p>
+              </div>
+              <div class="courses-carousel-wrapper">
+                <button class="carousel-btn prev-btn" id="prevBtn">
+                  <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="courses-carousel" id="coursesCarousel">
+                  <div class="course-card">
+                    <div class="course-image">
+                      <img src="assets/course1.png" alt="AI & Machine Learning" loading="lazy">
+                      <div class="course-badge">Bestseller</div>
+                    </div>
+                    <div class="course-content">
+                      <h3>AI & Machine Learning Fundamentals</h3>
+                      <p class="course-instructor">
+                        <i class="fas fa-user"></i> Dr. Sarah Chen
+                      </p>
+                      <div class="course-meta">
+                        <div class="course-rating">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star-half-alt"></i>
+                          <span>4.8</span>
+                        </div>
+                        <div class="course-students">
+                          <i class="fas fa-users"></i> 12,450
+                        </div>
+                      </div>
+                      <div class="course-footer">
+                        <span class="course-price">$89.99</span>
+                        <a href="#" class="btn-view-details">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="course-card">
+                    <div class="course-image">
+                      <img src="assets/course2.png" alt="Web Development" loading="lazy">
+                      <div class="course-badge">New</div>
+                    </div>
+                    <div class="course-content">
+                      <h3>Full-Stack Web Development Bootcamp</h3>
+                      <p class="course-instructor">
+                        <i class="fas fa-user"></i> Mark Johnson
+                      </p>
+                      <div class="course-meta">
+                        <div class="course-rating">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <span>5.0</span>
+                        </div>
+                        <div class="course-students">
+                          <i class="fas fa-users"></i> 8,230
+                        </div>
+                      </div>
+                      <div class="course-footer">
+                        <span class="course-price">$79.99</span>
+                        <a href="#" class="btn-view-details">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="course-card">
+                    <div class="course-image">
+                      <img src="assets/course3.png" alt="Data Science" loading="lazy">
+                      <div class="course-badge">Popular</div>
+                    </div>
+                    <div class="course-content">
+                      <h3>Data Science & Analytics Mastery</h3>
+                      <p class="course-instructor">
+                        <i class="fas fa-user"></i> Prof. Lisa Wang
+                      </p>
+                      <div class="course-meta">
+                        <div class="course-rating">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <span>4.9</span>
+                        </div>
+                        <div class="course-students">
+                          <i class="fas fa-users"></i> 15,890
+                        </div>
+                      </div>
+                      <div class="course-footer">
+                        <span class="course-price">$99.99</span>
+                        <a href="#" class="btn-view-details">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="course-card">
+                    <div class="course-image">
+                      <img src="assets/course1.png" alt="Python Programming" loading="lazy">
+                      <div class="course-badge">Trending</div>
+                    </div>
+                    <div class="course-content">
+                      <h3>Python Programming Complete Guide</h3>
+                      <p class="course-instructor">
+                        <i class="fas fa-user"></i> John Smith
+                      </p>
+                      <div class="course-meta">
+                        <div class="course-rating">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star-half-alt"></i>
+                          <span>4.7</span>
+                        </div>
+                        <div class="course-students">
+                          <i class="fas fa-users"></i> 20,150
+                        </div>
+                      </div>
+                      <div class="course-footer">
+                        <span class="course-price">$69.99</span>
+                        <a href="#" class="btn-view-details">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <button class="carousel-btn next-btn" id="nextBtn">
+                  <i class="fas fa-chevron-right"></i>
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- AI Assistant Section -->
+          <section class="ai-assistant">
+            <div class="container">
+              <div class="ai-assistant-content">
+                <div class="ai-assistant-image" data-aos="fade-right">
+                  <img src="assets/ai-assistant.png" alt="AI Learning Assistant" loading="lazy">
+                  <div class="ai-glow"></div>
+                </div>
+                <div class="ai-assistant-text" data-aos="fade-left">
+                  <h2>Meet Your AI Learning Assistant</h2>
+                  <p class="ai-intro">Your personal AI companion that makes learning engaging, efficient, and effective.
+                  </p>
+                  <ul class="ai-features-list">
+                    <li>
+                      <i class="fas fa-check-circle"></i>
+                      <div>
+                        <strong>Instant Help</strong>
+                        <p>Get immediate answers to your questions, any time of day or night</p>
+                      </div>
+                    </li>
+                    <li>
+                      <i class="fas fa-check-circle"></i>
+                      <div>
+                        <strong>Smart Explanations</strong>
+                        <p>Receive detailed explanations tailored to your learning level</p>
+                      </div>
+                    </li>
+                    <li>
+                      <i class="fas fa-check-circle"></i>
+                      <div>
+                        <strong>Personalized Learning</strong>
+                        <p>Adaptive curriculum that evolves based on your progress and goals</p>
+                      </div>
+                    </li>
+                    <li>
+                      <i class="fas fa-check-circle"></i>
+                      <div>
+                        <strong>Practice Questions</strong>
+                        <p>Generate unlimited practice problems to reinforce your understanding</p>
+                      </div>
+                    </li>
+                  </ul>
+                  <a href="#" class="btn btn-primary">
+                    <i class="fas fa-comments"></i> Try the AI Assistant
+                  </a>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Analytics Section -->
+          <section class="analytics">
+            <div class="container">
+              <div class="analytics-content">
+                <div class="analytics-text" data-aos="fade-right">
+                  <h2>Track Your Progress in Real-Time</h2>
+                  <p class="analytics-intro">Visualize your learning journey with comprehensive analytics and insights.
+                  </p>
+                  <div class="analytics-features">
+                    <div class="analytics-feature-item">
+                      <div class="analytics-icon">
+                        <i class="fas fa-chart-line"></i>
+                      </div>
+                      <div>
+                        <h4>Performance Metrics</h4>
+                        <p>Monitor your quiz scores, completion rates, and time invested</p>
+                      </div>
+                    </div>
+                    <div class="analytics-feature-item">
+                      <div class="analytics-icon">
+                        <i class="fas fa-bullseye"></i>
+                      </div>
+                      <div>
+                        <h4>Skill Mapping</h4>
+                        <p>Identify strengths and areas for improvement with detailed skill breakdowns</p>
+                      </div>
+                    </div>
+                    <div class="analytics-feature-item">
+                      <div class="analytics-icon">
+                        <i class="fas fa-trophy"></i>
+                      </div>
+                      <div>
+                        <h4>Achievement Badges</h4>
+                        <p>Earn badges and rewards as you hit learning milestones</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="analytics-image" data-aos="fade-left">
+                  <div class="glass-card">
+                    <img src="assets/analytics-preview.png" alt="Learning Analytics Dashboard" loading="lazy">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Testimonials Section -->
+          <section class="testimonials">
+            <div class="container">
+              <div class="section-header">
+                <h2 class="section-title">What Our Students Say</h2>
+                <p class="section-subtitle">Join thousands of successful learners worldwide</p>
+              </div>
+              <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonial-card active">
+                  <div class="testimonial-content">
+                    <div class="quote-icon">
+                      <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">"The AI tutor is incredible! It's like having a personal instructor
+                      available
+                      24/7. My coding skills improved dramatically in just 3 months."</p>
+                    <div class="testimonial-author">
+                      <div class="author-image">
+                        <div class="avatar" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                          <span>JD</span>
+                        </div>
+                      </div>
+                      <div class="author-info">
+                        <h4>James Davis</h4>
+                        <p>Software Developer</p>
+                      </div>
+                    </div>
+                    <div class="testimonial-rating">
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                    </div>
+                  </div>
+                </div>
+                <div class="testimonial-card">
+                  <div class="testimonial-content">
+                    <div class="quote-icon">
+                      <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">"The adaptive learning feature is a game-changer. It perfectly adjusts
+                      to my
+                      pace and learning style. I've never felt more confident in my abilities."</p>
+                    <div class="testimonial-author">
+                      <div class="author-image">
+                        <div class="avatar" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                          <span>SM</span>
+                        </div>
+                      </div>
+                      <div class="author-info">
+                        <h4>Sarah Martinez</h4>
+                        <p>Data Analyst</p>
+                      </div>
+                    </div>
+                    <div class="testimonial-rating">
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                    </div>
+                  </div>
+                </div>
+                <div class="testimonial-card">
+                  <div class="testimonial-content">
+                    <div class="quote-icon">
+                      <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">"Best investment in my career! The courses are comprehensive, the
+                      platform is
+                      intuitive, and the certifications actually got me noticed by recruiters."</p>
+                    <div class="testimonial-author">
+                      <div class="author-image">
+                        <div class="avatar" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                          <span>MC</span>
+                        </div>
+                      </div>
+                      <div class="author-info">
+                        <h4>Michael Chen</h4>
+                        <p>UX Designer</p>
+                      </div>
+                    </div>
+                    <div class="testimonial-rating">
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="testimonials-dots" id="testimonialsDots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Pricing Section -->
+          <section class="pricing" id="pricing">
+            <div class="container">
+              <div class="section-header">
+                <h2 class="section-title">Choose Your Plan</h2>
+                <p class="section-subtitle">Flexible pricing options for every learner</p>
+              </div>
+              <div class="pricing-toggle">
+                <span class="toggle-label" id="monthlyLabel">Monthly</span>
+                <label class="toggle-switch">
+                  <input type="checkbox" id="pricingToggle">
+                  <span class="toggle-slider"></span>
+                </label>
+                <span class="toggle-label" id="yearlyLabel">Yearly <span class="save-badge">Save 20%</span></span>
+              </div>
+              <div class="pricing-cards">
+                <div class="pricing-card" data-aos="fade-up">
+                  <h3>Free</h3>
+                  <div class="pricing-price">
+                    <span class="currency">$</span>
+                    <span class="amount" data-monthly="0" data-yearly="0">0</span>
+                    <span class="period">/month</span>
+                  </div>
+                  <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Access to 5 free courses</li>
+                    <li><i class="fas fa-check"></i> Basic AI assistance</li>
+                    <li><i class="fas fa-check"></i> Community support</li>
+                    <li><i class="fas fa-check"></i> Progress tracking</li>
+                    <li><i class="fas fa-times"></i> Course certificates</li>
+                    <li><i class="fas fa-times"></i> Advanced analytics</li>
+                    <li><i class="fas fa-times"></i> Priority support</li>
+                  </ul>
+                  <a href="#" class="btn btn-outline">Get Started</a>
+                </div>
+                <div class="pricing-card featured" data-aos="fade-up" data-aos-delay="100">
+                  <div class="popular-badge">Most Popular</div>
+                  <h3>Pro</h3>
+                  <div class="pricing-price">
+                    <span class="currency">$</span>
+                    <span class="amount" data-monthly="29" data-yearly="23">29</span>
+                    <span class="period">/month</span>
+                  </div>
+                  <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Unlimited course access</li>
+                    <li><i class="fas fa-check"></i> Advanced AI tutor</li>
+                    <li><i class="fas fa-check"></i> Download resources</li>
+                    <li><i class="fas fa-check"></i> Course certificates</li>
+                    <li><i class="fas fa-check"></i> Advanced analytics</li>
+                    <li><i class="fas fa-check"></i> Priority support</li>
+                    <li><i class="fas fa-times"></i> 1-on-1 mentoring</li>
+                  </ul>
+                  <a href="#" class="btn btn-primary">Start Free Trial</a>
+                </div>
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="200">
+                  <h3>Premium</h3>
+                  <div class="pricing-price">
+                    <span class="currency">$</span>
+                    <span class="amount" data-monthly="59" data-yearly="47">59</span>
+                    <span class="period">/month</span>
+                  </div>
+                  <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Everything in Pro</li>
+                    <li><i class="fas fa-check"></i> 1-on-1 mentoring sessions</li>
+                    <li><i class="fas fa-check"></i> Custom learning paths</li>
+                    <li><i class="fas fa-check"></i> Career guidance</li>
+                    <li><i class="fas fa-check"></i> Job placement assistance</li>
+                    <li><i class="fas fa-check"></i> Lifetime access</li>
+                    <li><i class="fas fa-check"></i> VIP community</li>
+                  </ul>
+                  <a href="#" class="btn btn-outline">Contact Sales</a>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Footer -->
+          <footer class="footer">
+            <div class="container">
+              <div class="footer-content">
+                <div class="footer-column">
+                  <div class="footer-logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>LearnAI</span>
+                  </div>
+                  <p>Empowering learners worldwide with AI-powered education. Transform your future, one course at a
+                    time.</p>
+                  <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                  </div>
+                </div>
+                <div class="footer-column">
+                  <h4>Company</h4>
+                  <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Blog</a></li>
+                  </ul>
+                </div>
+                <div class="footer-column">
+                  <h4>Support</h4>
+                  <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Community</a></li>
+                  </ul>
+                </div>
+                <div class="footer-column">
+                  <h4>Legal</h4>
+                  <ul>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                    <li><a href="#">Accessibility</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="footer-bottom">
+                <p>&copy; 2025 LearnAI. All rights reserved. Built with ❤️ for learners worldwide.</p>
+              </div>
+            </div>
+          </footer>
+
+          <script src="script.js"></script>
+</body>
+
+</html>
